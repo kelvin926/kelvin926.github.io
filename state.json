@@ -2,7 +2,11 @@
   "site": "https://home.hyunseo.kr/",
   "updated": "2026-12-12",
   "focus": ["Vision-language-action models", "End-to-end autonomous driving", "Mobile robotics and robot learning"],
-  "featured_project": "romo-s",
+  "project_grid": {"columns": {"mobile": 1, "desktop": 2}, "first_pair": ["romo-s", "romo-b"]},
+  "project_visuals": {
+    "romo-s": "Concept diagram of camera and LiDAR coverage",
+    "romo-b": "https://github.com/kelvin926/ROMO-B/tree/main/data/local/maps/mapping-20260717-195653"
+  },
   "next_milestones": {
     "expected_ms_graduation": "2027-02",
     "planned_phd_start": "2027-03"

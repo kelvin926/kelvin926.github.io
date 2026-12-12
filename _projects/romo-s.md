@@ -2,7 +2,9 @@
 layout: page
 title: "ROMO-S: Multimodal Spatial Understanding"
 description: Studying generated surround views for vision-language spatial understanding from a front camera and 360-degree LiDAR.
-card_description: Investigating generated surround views for spatial understanding from a front camera and 360-degree LiDAR.
+card_description: Testing whether surround views generated from a front camera and LiDAR help a robot locate objects.
+img: assets/img/projects/romo_s_sensing.webp
+img_alt: Concept diagram of a robot with a forward camera field of view and 360-degree LiDAR coverage
 importance: 0
 group: selected
 category: work
