@@ -67,7 +67,11 @@ latest_posts:
 <div class="home-news">
   <div class="home-news-item">
     <div class="home-news-date">2026.11</div>
-    <div class="home-news-text">Two manuscripts are under review: <a href="#kart">KART</a> and our <a href="#terrain2026">study on omnidirectional terrain classification</a> submitted to <em>IEEE Sensors Journal</em>.</div>
+    <div class="home-news-text"><a href="#kart">KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms</a> is under review.</div>
+  </div>
+  <div class="home-news-item">
+    <div class="home-news-date">2026.11</div>
+    <div class="home-news-text">Our <a href="#terrain2026">paper on omnidirectional terrain classification</a> is under review at <em>IEEE Sensors Journal</em>.</div>
   </div>
   <div class="home-news-item">
     <div class="home-news-date">2026.11</div>
