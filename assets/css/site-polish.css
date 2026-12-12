@@ -668,25 +668,35 @@ html[data-theme="dark"] {
   color: var(--global-text-color-light);
 }
 
-.publications #kart {
+.publications .row > [id]:has(.submission) {
   scroll-margin-top: 5.5rem;
 }
 
-.publications ol.bibliography li:has(#kart) {
+.publications ol.bibliography li:has(.submission) {
   margin-inline: -0.625rem;
   padding: 0.75rem 0.625rem;
   background: rgba(202, 128, 28, 0.08);
   border-radius: 0.45rem;
 }
 
-.publications ol.bibliography li:has(#kart) .abbr abbr {
+.publications ol.bibliography li:has(.submission) .abbr abbr {
   background-color: #94510a;
   color: #fff !important;
   white-space: normal;
 }
 
-.publications #kart .periodical {
+.publications .periodical:has(.submission) {
   color: var(--global-text-color-light);
+}
+
+.publications .journal-rank {
+  color: #102c86;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+html[data-theme="dark"] .publications .journal-rank {
+  color: #a8c6ff;
 }
 
 .portfolio .conference-entry a {
