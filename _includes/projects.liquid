@@ -5,7 +5,7 @@
         {% assign project_card_img = project.thumb | default: project.img %}
         {% assign project_img_alt = project.img_alt | default: project.title %}
         {% assign project_img_ext = project_card_img | split: '.' | last | downcase %}
-        <div class="project-card-media">
+        <div class="project-card-media{% if project.card_show_full_image %} project-card-media--full{% endif %}">
           {% if project_img_ext == 'gif' or project_img_ext == 'webp' %}
             <img
               src="{{ project_card_img | relative_url }}"
@@ -25,6 +25,9 @@
               alt=project_img_alt
               class="card-img-top project-card-image"
             %}
+          {% endif %}
+          {% if project.card_image_note %}
+            <span class="project-card-image-note">{{ project.card_image_note | escape }}</span>
           {% endif %}
         </div>
       {% endif %}

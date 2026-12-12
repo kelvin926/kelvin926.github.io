@@ -4,8 +4,9 @@
   "focus": ["Vision-language-action models", "End-to-end autonomous driving", "Mobile robotics and robot learning"],
   "project_grid": {"columns": {"mobile": 1, "desktop": 2}, "first_pair": ["romo-s", "romo-b"]},
   "project_visuals": {
-    "romo-s": "Concept diagram of camera and LiDAR coverage",
-    "romo-b": "https://github.com/kelvin926/ROMO-B/tree/main/data/local/maps/mapping-20260717-195653"
+    "romo-s": "Earlier AMR perception work: assets/img/projects/amr_lidar_tracking_panels.jpg",
+    "romo-b": "https://github.com/kelvin926/ROMO-B/blob/main/robot_ws/src/romo_b_operator_ui/web/qa-operator-main.png",
+    "residential-delivery-testbed": "assets/img/projects/residential_testbed_robot_categories.webp"
   },
   "next_milestones": {
     "expected_ms_graduation": "2027-02",

@@ -4,7 +4,9 @@ title: "Residential Delivery-Robot Testbed"
 description: Service scenarios and validation notes for residential delivery robots.
 card_description: Reviewing service scenarios and validation for residential delivery robots.
 img: assets/img/projects/residential_testbed_report_cover.webp
-img_alt: Cover page of the final report for residential delivery-robot testbed planning
+thumb: assets/img/projects/residential_testbed_robot_categories.webp
+img_alt: Five robot platform categories compared in the residential delivery testbed report
+card_show_full_image: true
 importance: 9
 group: other
 category: work
