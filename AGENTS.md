@@ -12,7 +12,7 @@ This repository is public.
 ## Academic portfolio
 
 - Limit projects to academic research and related robotics or autonomous driving work. Exclude personal utilities and hobby software.
-- Keep projects in matching 16:9 cards. Use original, public repository images or published paper figures, not generated artwork. Label related prior work and show screenshots and figures in full.
+- Keep projects in matching 16:9 cards. Use the project's own public images or published figures, not generated artwork or images from earlier projects. Keep full subjects visible.
 - Preserve the single-page About, Publications, Projects and CV layout, both institutional email contacts, and the HTML CV.
 - Keep current appointments distinct from future degree start dates. Confirm publication status and bibliographic details with the publisher before changing them.
 - Keep `state.json` limited to public project state. Exclude both maintenance files from the generated site.

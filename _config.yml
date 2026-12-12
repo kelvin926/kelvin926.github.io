@@ -7,9 +7,9 @@ first_name: Hyunseo
 middle_name:
 last_name: Jang
 contact_note: >
-  M.S. student at Korea University and research intern at AVE Lab, KAIST.
+  M.S. student at Korea University and incoming Ph.D. student at KAIST's AVE Lab (March 2027).
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Hyunseo Jang is an M.S. student at Korea University and a research intern at AVE Lab, KAIST. His research interests include vision-language-action models, end-to-end autonomous driving, and mobile robotics.
+  Hyunseo Jang is an M.S. student at Korea University and an incoming Ph.D. student at KAIST's AVE Lab (March 2027). His research interests include vision-language-action models, end-to-end autonomous driving, and mobile robotics.
 footer_text: >
   Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.

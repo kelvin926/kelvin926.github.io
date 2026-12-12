@@ -340,7 +340,6 @@ html[data-theme="dark"] {
 }
 
 .projects .project-card-media {
-  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -376,16 +375,25 @@ html[data-theme="dark"] {
   object-fit: contain;
 }
 
-.project-card-image-note {
-  position: absolute;
-  bottom: 0.45rem;
-  left: 0.55rem;
-  padding: 0.15rem 0.45rem;
-  border-radius: 0.2rem;
-  background: rgba(24, 26, 29, 0.86);
-  color: #fff;
-  font-size: 0.75rem;
-  line-height: 1.4;
+.projects .project-card-media--stacked,
+.projects .project-card-media--split {
+  display: grid;
+}
+
+.projects .project-card-media--split {
+  grid-template: minmax(0, 1fr) / 37% 63%;
+}
+
+.projects .project-card-media--stacked {
+  grid-template: repeat(2, minmax(0, 1fr)) / 100%;
+}
+
+.projects .project-card-media--split img:first-child {
+  object-fit: contain;
+}
+
+.projects .project-card-media--split img:last-child {
+  object-position: left center;
 }
 
 .project-page-hero,

@@ -3,9 +3,11 @@ layout: page
 title: "ROMO-B: Robot Navigation and Integration"
 description: ROS 2 platform software for LiDAR mapping, localization, waypoint navigation, and robot operation.
 card_description: Integrating LiDAR mapping, localization, and waypoint navigation in ROS 2 with Nav2 and Autoware.
-img: assets/img/projects/romo_b_operator.jpg
-img_alt: ROMO-B operator console showing motion controls and wheel feedback
-card_show_full_image: true
+img: assets/img/projects/romo_b_platform.jpg
+img_alt: ROMO-B mobile platform with two OpenArm manipulators
+card_pair: split
+card_secondary: assets/img/projects/romo_b_navigation.png
+card_secondary_alt: ROMO-B robots on parallel navigation routes in simulation
 importance: 1
 group: selected
 category: work

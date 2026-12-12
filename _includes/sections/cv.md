@@ -1,7 +1,7 @@
 ### education
 
 **KAIST, Cho Chun Shik Graduate School of Mobility**<br>
-Incoming Ph.D. Student, AVE Lab<br>
+Incoming Ph.D. Student, [AVE Lab](https://ave.kaist.ac.kr/members/)<br>
 Admitted Sep. 2026; starting Mar. 2027
 
 **Korea University, Department of Mobility Science and Engineering**<br>
@@ -13,11 +13,9 @@ Expected graduation: Feb. 2027
 B.S., Department of Mobility Science and Engineering<br>
 Feb. 2025, graduated with honors
 
-### current research appointment
+### research interests
 
-**Research Intern, [AVE Lab, KAIST](https://ave.kaist.ac.kr/members/)**<br>
-Cho Chun Shik Graduate School of Mobility<br>
-Research interests: vision-language-action (VLA) models, end-to-end autonomous driving, and mobile robotics.
+Vision-language-action (VLA) models, end-to-end autonomous driving, and mobile robotics.
 
 ### selected research projects
 
