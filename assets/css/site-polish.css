@@ -668,6 +668,7 @@ html[data-theme="dark"] {
   color: var(--global-text-color-light);
 }
 
+.about-content > #news,
 .publications .row > [id]:has(.submission) {
   scroll-margin-top: 5.5rem;
 }
@@ -689,13 +690,13 @@ html[data-theme="dark"] {
   color: var(--global-text-color-light);
 }
 
-.publications .journal-rank {
+.journal-rank {
   color: #102c86;
   font-weight: 750;
   white-space: nowrap;
 }
 
-html[data-theme="dark"] .publications .journal-rank {
+html[data-theme="dark"] .journal-rank {
   color: #a8c6ff;
 }
 
