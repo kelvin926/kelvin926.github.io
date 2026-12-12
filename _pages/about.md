@@ -30,7 +30,7 @@ latest_posts:
 
 <div class="home-intro">
   <p class="home-lede">
-    I am an M.S. student in Mobility Science and Engineering at Korea University. In March 2027, I will begin my Ph.D. in the <a href="https://ave.kaist.ac.kr/members/">AVE Lab</a> at KAIST's Cho Chun Shik Graduate School of Mobility.
+    I am an M.S. student in the <a href="https://fieldrobotlab.com/">Field Robot Lab</a> at Korea University's Department of Mobility Science and Engineering. In March 2027, I will begin my Ph.D. in the <a href="https://ave.kaist.ac.kr/">AVE Lab</a> at KAIST's Cho Chun Shik Graduate School of Mobility.
   </p>
   <p class="home-lede">
     I am interested in vision-language-action (VLA) models and end-to-end autonomous driving. My work on mobile robots spans perception, navigation, and manipulation. In <a href="/projects/romo-s/">ROMO-S</a>, I study whether surround views generated from a front camera and LiDAR help a robot locate objects outside the camera's field of view.
