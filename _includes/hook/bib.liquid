@@ -1,1 +1,15 @@
-{% comment %}Add publication-specific display overrides here only when the BibTeX metadata is insufficient.{% endcomment %}
+{% if entry.volume %}
+  {% capture entrytype %}{{ entrytype }}, vol. {{ entry.volume }}{% endcapture %}
+  {% if entry.number contains 'Part' %}
+    {% capture entrytype %}{{ entrytype }}, {{ entry.number }}{% endcapture %}
+  {% elsif entry.number %}
+    {% capture entrytype %}{{ entrytype }}, no. {{ entry.number }}{% endcapture %}
+  {% endif %}
+{% endif %}
+{% if entry.pages %}
+  {% if entry.pages contains '-' or entry.pages contains '–' or entry.type != 'article' %}
+    {% capture entrytype %}{{ entrytype }}, pp. {{ entry.pages | replace: '--', '–' }}{% endcapture %}
+  {% else %}
+    {% capture entrytype %}{{ entrytype }}, article {{ entry.pages }}{% endcapture %}
+  {% endif %}
+{% endif %}

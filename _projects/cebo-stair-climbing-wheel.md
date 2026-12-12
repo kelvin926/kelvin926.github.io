@@ -6,7 +6,7 @@ card_description: Optimizing wheel designs for stair climbing with Bayesian opti
 img: assets/img/projects/cebo_physical_stair_guided.webp
 thumb: assets/img/projects/cebo_physical_stair_guided.webp
 img_alt: Physical stair-climbing test clip for the T-pedal wheel robot with manual guidance
-importance: 6
+importance: 7
 group: selected
 category: work
 permalink: /projects/cebo-stair-climbing-wheel/

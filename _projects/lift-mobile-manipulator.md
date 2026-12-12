@@ -6,7 +6,7 @@ card_description: Shelf-transfer policy evaluation in simulation, with 41/50 suc
 img: assets/img/projects/lift_mobile_manipulator_platform.webp
 thumb: assets/img/projects/lift_mobile_manipulator_platform.webp
 img_alt: Lift-equipped mobile manipulator platform moving in a rack environment
-importance: 3
+importance: 5
 group: selected
 category: work
 permalink: /projects/lift-mobile-manipulator/

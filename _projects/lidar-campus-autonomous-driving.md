@@ -2,11 +2,11 @@
 layout: page
 title: "LiDAR-Based Campus Autonomous Driving"
 description: RTK-surveyed HD map, Autoware waypoint driving, and pedestrian tests.
-card_description: Developing campus autonomous driving with HD maps, Autoware, and pedestrian tests.
+card_description: Testing waypoint driving and LiDAR pedestrian detection on a campus route mapped with RTK.
 img: assets/img/projects/lidar_campus_sonata_drive.webp
 thumb: assets/img/projects/lidar_campus_sonata_drive.webp
 img_alt: In-vehicle campus autonomous-driving test on a Hyundai Sonata platform
-importance: 8
+importance: 2
 group: selected
 category: work
 permalink: /projects/lidar-campus-autonomous-driving/

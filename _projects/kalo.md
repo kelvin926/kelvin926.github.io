@@ -6,7 +6,7 @@ card_description: Arm-motion-assisted launch in simulation, with 15.1% higher ea
 img: assets/img/projects/kalo_arm_swing_proposed.webp
 thumb: assets/img/projects/kalo_arm_swing_proposed.webp
 img_alt: KALO launch evaluation for a Go2W-OpenArm wheeled-legged robot platform
-importance: 2
+importance: 4
 group: selected
 category: work
 permalink: /projects/kalo/

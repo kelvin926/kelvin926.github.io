@@ -1,0 +1,11 @@
+{
+  "site": "https://home.hyunseo.kr/",
+  "updated": "2026-12-12",
+  "focus": ["Vision-language-action models", "End-to-end autonomous driving", "Mobile robotics and robot learning"],
+  "featured_project": "romo-s",
+  "next_milestones": {
+    "expected_ms_graduation": "2027-02",
+    "planned_phd_start": "2027-03"
+  },
+  "pending_public_records": ["AIM 2026 shelf-transfer DOI and pages", "CASE 2026 local delivery publication status"]
+}

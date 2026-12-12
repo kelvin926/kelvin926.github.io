@@ -7,7 +7,7 @@ Admitted Sep. 2026; starting Mar. 2027
 **Korea University, Department of Mobility Science and Engineering**<br>
 M.S. Student, Field Robot Lab<br>
 Advisor: Prof. Youngeun Song<br>
-Expected Feb. 2027
+Expected graduation: Feb. 2027
 
 **Korea University, Department of Mobility Science and Engineering**<br>
 B.S., Department of Mobility Science and Engineering<br>
@@ -15,41 +15,31 @@ Feb. 2025, graduated with honors
 
 ### current research appointment
 
-**Research Intern, AVE Lab, KAIST**<br>
+**Research Intern, [AVE Lab, KAIST](https://ave.kaist.ac.kr/members/)**<br>
 Cho Chun Shik Graduate School of Mobility<br>
-Current appointment before starting the Ph.D. program in Mar. 2027
-
-### research profile
-
-My current work investigates camera-LiDAR scene understanding and vision-language models for mobile robots. In ROMO-S, I study whether generated surround views provide useful spatial information beyond a forward-facing camera, with comparisons against bird's-eye-view representations. My earlier work includes ROS/Autoware-based autonomous mobile-robot systems and Isaac Lab/RSL-RL environments for wheeled-legged and mobile-manipulation tasks.
-
-- Multimodal perception with camera-LiDAR fusion, surround-view generation, and vision-language spatial understanding
-- Autonomous driving with environment understanding, detection/tracking, and perception-to-planning integration
-- Robot learning and simulation with Isaac Lab, RSL-RL, PPO, MDP formulation, reward shaping, curriculum design, and policy evaluation
-- Field-system integration with ROS2/Autoware, CAN, LiDAR mapping, and autonomous navigation
-- Stability-aware evaluation for mobile manipulation, chassis leveling, and rough-terrain driving
+Research interests: vision-language-action (VLA) models, end-to-end autonomous driving, and mobile robotics.
 
 ### selected research projects
 
-- [ROMO-S: Multimodal Spatial Understanding](/projects/romo-s/): ongoing study of generated surround views and bird's-eye-view representations under matched front-camera and LiDAR inputs.
-- [ROMO-B: Robot Navigation and Integration](/projects/romo-b/): public ROS 2 platform workspace for LiDAR mapping/localization, Nav2/Autoware navigation, and operator tools.
-- [KALO: Kangaroo-LocoManipulation](/projects/kalo/): arm-motion-assisted launch control for improving acceleration and stability in a mobile manipulator.
-- [Lift-Equipped Mobile Manipulator](/projects/lift-mobile-manipulator/): shelf-transfer mobile-manipulation task with Isaac Lab PPO setup and success/failure analysis.
-- [Rough-Terrain Wheeled-Legged AMR](/projects/keti-amr/): reinforcement-learning setup for velocity tracking and chassis leveling.
-- [Inventory-Inspection Robot Adaptive Suspension](/projects/inventory-inspection-adaptive-suspension/): suspension-stabilization workflow for full-lift driving of a 10 m-class inventory-inspection robot.
-- [CEBO-Based Stair-Climbing Wheel Design](/projects/cebo-stair-climbing-wheel/): CoppeliaSim evaluation-loop automation and optimization for T-pedal wheel design.
-- [On-Campus Autonomous Mobile Robot Systems](/projects/amr-integration/): ROS/Autoware AMR integration, LiDAR mapping, detection/tracking, waypoint driving, and campus validation.
-- [LiDAR-Based Campus Autonomous Driving](/projects/lidar-campus-autonomous-driving/): RTK-surveyed campus HD map, Autoware waypoint driving, and LiDAR pedestrian-detection tests.
+- [ROMO-S](/projects/romo-s/): comparing generated surround views and bird's-eye views for spatial reasoning with the same camera and LiDAR inputs.
+- [ROMO-B](/projects/romo-b/): ROS 2 software for LiDAR mapping, localization, and waypoint navigation with Nav2 and Autoware.
+- [LiDAR-Based Campus Autonomous Driving](/projects/lidar-campus-autonomous-driving/): RTK mapping, Autoware waypoint driving, and pedestrian detection on a Hyundai Sonata.
+- [On-Campus Autonomous Mobile Robot Systems](/projects/amr-integration/): indoor and outdoor navigation with LiDAR mapping and object tracking.
+- [KALO](/projects/kalo/): using arm motion to assist acceleration and maintain stability during launch in simulation.
+- [Lift-Equipped Mobile Manipulator](/projects/lift-mobile-manipulator/): training and evaluating a shelf-transfer policy in Isaac Lab.
+- [Rough-Terrain Wheeled-Legged AMR](/projects/keti-amr/): velocity tracking and chassis leveling on uneven terrain.
+- [CEBO](/projects/cebo-stair-climbing-wheel/): Bayesian optimization of stair-climbing wheels using automated CoppeliaSim trials.
+- [Inventory-Inspection Robot Adaptive Suspension](/projects/inventory-inspection-adaptive-suspension/): evaluating stability in simulation with the lift fully extended.
 
 ### technical skills
 
-**Robot Learning / Simulation:** Isaac Lab, Isaac Sim, RSL-RL, PyTorch, PPO, MDP formulation, reward shaping, curriculum design, policy evaluation
+**Perception and navigation:** camera-LiDAR fusion, vision-language models, LiDAR mapping, object detection and tracking, DBSCAN, Kalman filtering, Nav2, Autoware
 
-**Robot Software / Integration:** ROS2, ROS, Autoware, Python, C++, Linux, CAN, Git
+**Robot software and integration:** ROS 2, ROS, Python, C++, Linux, CAN, Git
 
-**Perception / Navigation:** camera-LiDAR fusion, vision-language models, bird's-eye-view representations, LiDAR mapping, object detection/tracking, DBSCAN, Kalman filtering, ROS/Autoware perception integration
+**Robot learning and simulation:** PyTorch, Isaac Lab, Isaac Sim, RSL-RL, PPO, reward design, curriculum learning, policy evaluation
 
-**Design / Optimization:** Bayesian optimization, CoppeliaSim, CAD, Ansys, hardware feasibility testing
+**Design and optimization:** Bayesian optimization, CoppeliaSim, CAD, Ansys, hardware feasibility testing
 
 ### honors
 

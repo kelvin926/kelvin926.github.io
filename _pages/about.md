@@ -30,10 +30,10 @@ latest_posts:
 
 <div class="home-intro">
   <p class="home-lede">
-    I am an M.S. student in Mobility Science and Engineering at Korea University and a research intern at <a href="https://ave.kaist.ac.kr/">AVE Lab, KAIST</a>. I will join KAIST's Cho Chun Shik Graduate School of Mobility as a Ph.D. student in March 2027.
+    I am an M.S. student in Mobility Science and Engineering at Korea University and a research intern at <a href="https://ave.kaist.ac.kr/members/">AVE Lab, KAIST</a>. I will begin my Ph.D. at KAIST's Cho Chun Shik Graduate School of Mobility in March 2027.
   </p>
   <p class="home-lede">
-    My research investigates camera-LiDAR scene representations and vision-language models for mobile robots. In <a href="/projects/romo-s/">ROMO-S</a>, I study whether generated surround views support spatial understanding beyond a forward-facing camera. My earlier work includes autonomous mobile-robot integration, reinforcement learning, and simulation-based design optimization.
+    I am interested in vision-language-action (VLA) models and end-to-end autonomous driving. My work on mobile robots spans perception, navigation, and manipulation. In <a href="/projects/romo-s/">ROMO-S</a>, I study whether surround views generated from a front camera and LiDAR help a robot locate objects outside the camera's field of view.
   </p>
   <div class="home-linkbar" aria-label="Profile links">
     <a href="mailto:kelvin926@korea.ac.kr">Email (Korea University)</a>
@@ -47,16 +47,16 @@ latest_posts:
 
 <div class="home-focus-row" aria-label="Research focus">
   <div class="home-focus-item">
-    <strong>Multimodal robot perception</strong>
-    <span>Camera-LiDAR scene representations, surround-view generation, and vision-language spatial understanding.</span>
+    <strong>Vision-Language-Action Models</strong>
+    <span>How visual observations and language guide a robot's actions.</span>
   </div>
   <div class="home-focus-item">
-    <strong>Learning-based robotics</strong>
-    <span>Mobile manipulation, reinforcement learning, reward design, and policy evaluation.</span>
+    <strong>End-to-End Autonomous Driving</strong>
+    <span>Learning to plan a vehicle's path directly from sensor data.</span>
   </div>
   <div class="home-focus-item">
-    <strong>System integration and validation</strong>
-    <span>ROS2/Autoware integration, simulation validation, and field testing.</span>
+    <strong>Mobile Robotics and Robot Learning</strong>
+    <span>LiDAR navigation, mobile manipulation, and reinforcement learning.</span>
   </div>
 </div>
 
@@ -66,24 +66,16 @@ latest_posts:
 
 <div class="home-news">
   <div class="home-news-item">
-    <div class="home-news-date">2026.09</div>
-    <div class="home-news-text">I was admitted to the Ph.D. program at KAIST's Cho Chun Shik Graduate School of Mobility and will join <a href="https://ave.kaist.ac.kr/">AVE Lab</a> as a Ph.D. student in March 2027. I am currently a research intern in the lab.</div>
+    <div class="home-news-date">2026.11</div>
+    <div class="home-news-text">Our <a href="https://doi.org/10.1016/j.aei.2026.105096">CEBO paper on stair-climbing wheel design</a> appeared in the November issue of <em>Advanced Engineering Informatics</em>.</div>
   </div>
   <div class="home-news-item">
     <div class="home-news-date">2026.09</div>
-    <div class="home-news-text">Ongoing work on <a href="/projects/romo-s/">ROMO-S</a>: evaluating generated surround views for vision-language spatial understanding with front-camera and LiDAR inputs.</div>
-  </div>
-  <div class="home-news-item">
-    <div class="home-news-date">2026</div>
-    <div class="home-news-text">The <a href="https://doi.org/10.1016/j.aei.2026.105096">CEBO paper</a> is published in <em>Advanced Engineering Informatics</em>, Vol. 76, Part C, Article 105096 (November 2026 issue).</div>
+    <div class="home-news-text">I was admitted to KAIST's Cho Chun Shik Graduate School of Mobility. I will join <a href="https://ave.kaist.ac.kr/">AVE Lab</a> as a Ph.D. student in March 2027.</div>
   </div>
   <div class="home-news-item">
     <div class="home-news-date">2026.07</div>
-    <div class="home-news-text"><a href="https://doi.org/10.1109/AIM65483.2026.11658017">KALO</a> was published in IEEE/ASME AIM 2026, pp. 1-6. The paper is available on <a href="https://ieeexplore.ieee.org/document/11658017">IEEE Xplore</a>.</div>
-  </div>
-  <div class="home-news-item">
-    <div class="home-news-date">2026</div>
-    <div class="home-news-text">The <a href="/projects/lift-mobile-manipulator/">lift-equipped mobile manipulator paper</a> was published at IEEE/ASME AIM 2026.</div>
+    <div class="home-news-text">IEEE/ASME AIM 2026 published our papers on <a href="https://doi.org/10.1109/AIM65483.2026.11658017">KALO</a> and a <a href="/projects/lift-mobile-manipulator/">lift-equipped mobile manipulator for shelf transfer</a>.</div>
   </div>
   <div class="home-news-item">
     <div class="home-news-date">2026</div>
