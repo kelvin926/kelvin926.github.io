@@ -13,6 +13,6 @@
     "expected_ms_graduation": "2027-02",
     "planned_phd_start": "2027-03"
   },
-  "under_review": ["KART"],
+  "under_review": [{"title": "KART", "submission_year": 2026}],
   "pending_public_records": ["AIM 2026 shelf-transfer DOI and pages", "CASE 2026 local delivery publication status"]
 }

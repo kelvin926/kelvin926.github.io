@@ -15,5 +15,5 @@ This repository is public.
 - Keep projects in matching 16:9 cards. Use the project's own public images or published figures, not generated artwork or images from earlier projects. Keep full subjects visible.
 - Preserve the single-page About, Publications, Projects and CV layout, both institutional email contacts, and the HTML CV.
 - Keep current appointments distinct from future degree start dates. Confirm publication status and bibliographic details with the publisher before changing them.
-- Keep manuscripts under review separate from accepted and published work in the year-grouped bibliography.
+- Group manuscripts under review by submission year and distinguish them from accepted and published work with an explicit status badge.
 - Keep `state.json` limited to public project state. Exclude both maintenance files from the generated site.
