@@ -67,7 +67,11 @@ latest_posts:
 <div class="home-news">
   <div class="home-news-item">
     <div class="home-news-date">2026.11</div>
-    <div class="home-news-text">Our <a href="https://doi.org/10.1016/j.aei.2026.105096">CEBO paper on stair-climbing wheel design</a> appeared in the November issue of <em>Advanced Engineering Informatics</em>.</div>
+    <div class="home-news-text">Two manuscripts are under review: <a href="#kart">KART</a> and our <a href="#terrain2026">study on omnidirectional terrain classification</a> submitted to <em>IEEE Sensors Journal</em>.</div>
+  </div>
+  <div class="home-news-item">
+    <div class="home-news-date">2026.11</div>
+    <div class="home-news-text">Our <a href="https://doi.org/10.1016/j.aei.2026.105096">CEBO paper on stair-climbing wheel design</a> was published in <strong class="journal-rank" title="{{ site.data.venues.AEI.ranking.detail | escape }}">[{{ site.data.venues.AEI.ranking.label }}]</strong> <em>Advanced Engineering Informatics</em>.</div>
   </div>
   <div class="home-news-item">
     <div class="home-news-date">2026.09</div>
