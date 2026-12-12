@@ -766,6 +766,22 @@ html[data-theme="dark"] {
   color: var(--global-text-color-light);
 }
 
+.publications .manuscript {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.publications .review-status {
+  padding: 0.13rem 0.5rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+}
+
 .portfolio .conference-entry a {
   overflow-wrap: anywhere;
 }
