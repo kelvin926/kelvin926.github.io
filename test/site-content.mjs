@@ -14,7 +14,7 @@ for (const name of projectFiles) {
   const filePath = path.join(projectDir, name);
   const content = fs.readFileSync(filePath, "utf8");
 
-  for (const match of content.matchAll(/^(?:img|thumb):\s*(\S+)/gm)) {
+  for (const match of content.matchAll(/^(?:img|thumb|card_secondary):\s*(\S+)/gm)) {
     const assetPath = path.join(root, match[1]);
     if (!fs.existsSync(assetPath)) {
       errors.push(`${name}: missing asset ${match[1]}`);
