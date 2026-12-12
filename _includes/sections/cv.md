@@ -5,7 +5,7 @@ Incoming Ph.D. Student, [AVE Lab](https://ave.kaist.ac.kr/members/)<br>
 Admitted Sep. 2026; starting Mar. 2027
 
 **Korea University, Department of Mobility Science and Engineering**<br>
-M.S. Student, Field Robot Lab<br>
+M.S. Student, [Field Robot Lab](https://fieldrobotlab.com/)<br>
 Advisor: Prof. Youngeun Song<br>
 Expected graduation: Feb. 2027
 

@@ -12,8 +12,8 @@ profile:
   image_circular: false
   more_info: >
     <div class="profile-contact">
-      <span>Field Robot Lab, Korea University</span>
-      <span>AVE Lab, KAIST</span>
+      <span><a href="https://fieldrobotlab.com/">Field Robot Lab</a>, Korea University</span>
+      <span><a href="https://ave.kaist.ac.kr/">AVE Lab</a>, KAIST</span>
       <a href="mailto:kelvin926@korea.ac.kr">kelvin926@korea.ac.kr</a>
       <a href="mailto:hsjang@kaist.ac.kr">hsjang@kaist.ac.kr</a>
     </div>
