@@ -668,19 +668,24 @@ html[data-theme="dark"] {
   color: var(--global-text-color-light);
 }
 
-.publications .manuscript {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.65rem;
+.publications #kart {
   scroll-margin-top: 5.5rem;
 }
 
-.publications .review-status {
-  padding: 0.13rem 0.5rem;
-  border: 1px solid var(--global-divider-color);
-  border-radius: 0.35rem;
-  font-size: 0.85rem;
+.publications ol.bibliography li:has(#kart) {
+  margin-inline: -0.625rem;
+  padding: 0.75rem 0.625rem;
+  background: rgba(202, 128, 28, 0.08);
+  border-radius: 0.45rem;
+}
+
+.publications ol.bibliography li:has(#kart) .abbr abbr {
+  background-color: #94510a;
+  color: #fff !important;
+  white-space: normal;
+}
+
+.publications #kart .periodical {
   color: var(--global-text-color-light);
 }
 
