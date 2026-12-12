@@ -1,6 +1,7 @@
 ### education
 
-**KAIST, Cho Chun Shik Graduate School of Mobility**<br>
+**Korea Advanced Institute of Science & Technology (KAIST)**<br>
+Cho Chun Shik Graduate School of Mobility<br>
 Incoming Ph.D. Student, [AVE Lab](https://ave.kaist.ac.kr/)<br>
 Admitted Sep. 2026; starting Mar. 2027
 

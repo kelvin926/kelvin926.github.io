@@ -1,7 +1,7 @@
 {
   "site": "https://home.hyunseo.kr/",
   "updated": "2026-12-12",
-  "profile": ["M.S. Student, Korea University", "Incoming Ph.D. Student, AVE Lab, KAIST"],
+  "profile": ["M.S. Student, Korea University", "Incoming Ph.D. Student, AVE Lab, Korea Advanced Institute of Science & Technology (KAIST)"],
   "focus": ["Vision-language-action models", "End-to-end autonomous driving", "Mobile robotics and robot learning"],
   "project_grid": {"columns": {"mobile": 1, "desktop": 2}, "first_pair": ["romo-s", "romo-b"]},
   "project_visuals": {

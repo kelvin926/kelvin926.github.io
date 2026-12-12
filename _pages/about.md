@@ -4,7 +4,7 @@ title: about
 permalink: /
 subtitle: >
   M.S. Student, Korea University<br>
-  Incoming Ph.D. Student, AVE Lab, KAIST
+  Incoming Ph.D. Student, AVE Lab, Korea Advanced Institute of Science &amp; Technology (KAIST)
 
 profile:
   align: right
@@ -13,7 +13,7 @@ profile:
   more_info: >
     <div class="profile-contact">
       <span><a href="https://fieldrobotlab.com/">Field Robot Lab</a>, Korea University</span>
-      <span><a href="https://ave.kaist.ac.kr/">AVE Lab</a>, KAIST</span>
+      <span><a href="https://ave.kaist.ac.kr/">AVE Lab</a>, Korea Advanced Institute of Science &amp; Technology (KAIST)</span>
       <a href="mailto:kelvin926@korea.ac.kr">kelvin926@korea.ac.kr</a>
       <a href="mailto:hsjang@kaist.ac.kr">hsjang@kaist.ac.kr</a>
     </div>
@@ -30,7 +30,7 @@ latest_posts:
 
 <div class="home-intro">
   <p class="home-lede">
-    I am an M.S. student in the <a href="https://fieldrobotlab.com/">Field Robot Lab</a> at Korea University's Department of Mobility Science and Engineering. In March 2027, I will begin my Ph.D. in the <a href="https://ave.kaist.ac.kr/">AVE Lab</a> at KAIST's Cho Chun Shik Graduate School of Mobility.
+    I am an M.S. student in the <a href="https://fieldrobotlab.com/">Field Robot Lab</a> at Korea University's Department of Mobility Science and Engineering. In March 2027, I will join the <a href="https://ave.kaist.ac.kr/">AVE Lab</a> as a Ph.D. student in the Cho Chun Shik Graduate School of Mobility.
   </p>
   <p class="home-lede">
     I am interested in vision-language-action (VLA) models and end-to-end autonomous driving. My work on mobile robots spans perception, navigation, and manipulation. In <a href="/projects/romo-s/">ROMO-S</a>, I study whether surround views generated from a front camera and LiDAR help a robot locate objects outside the camera's field of view.
@@ -79,7 +79,7 @@ latest_posts:
   </div>
   <div class="home-news-item">
     <div class="home-news-date">2026.09</div>
-    <div class="home-news-text">I was admitted to KAIST's Cho Chun Shik Graduate School of Mobility. I will join <a href="https://ave.kaist.ac.kr/">AVE Lab</a> as a Ph.D. student in March 2027.</div>
+    <div class="home-news-text">I was admitted to the Cho Chun Shik Graduate School of Mobility at the Korea Advanced Institute of Science &amp; Technology (KAIST). I will join <a href="https://ave.kaist.ac.kr/">AVE Lab</a> as a Ph.D. student in March 2027.</div>
   </div>
   <div class="home-news-item">
     <div class="home-news-date">2026.07</div>
