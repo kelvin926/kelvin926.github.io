@@ -9,6 +9,9 @@
 "AEI":
   url: https://www.sciencedirect.com/journal/advanced-engineering-informatics
   color: "#4b5563"
+  ranking:
+    label: "JCR Q1 | Top 2.2%"
+    detail: "2025 Journal Impact Factor: 4th in Engineering, Multidisciplinary"
 
 "Electronics":
   url: https://www.mdpi.com/journal/electronics

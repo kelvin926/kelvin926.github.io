@@ -1,3 +1,10 @@
+{% if entry.type == 'unpublished' %}
+  {% capture entrytype %}<em class="submission">{{ entry.journal | default: entry.howpublished }}</em>{% endcapture %}
+{% endif %}
+{% assign ranking = site.data.venues[entry.abbr].ranking %}
+{% if ranking %}
+  {% capture entrytype %}<strong class="journal-rank" title="{{ ranking.detail | escape }}">[{{ ranking.label }}]</strong> {{ entrytype }}{% endcapture %}
+{% endif %}
 {% if entry.volume %}
   {% capture entrytype %}{{ entrytype }}, vol. {{ entry.volume }}{% endcapture %}
   {% if entry.number contains 'Part' %}
