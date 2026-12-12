@@ -75,7 +75,7 @@ latest_posts:
   </div>
   <div class="home-news-item">
     <div class="home-news-date">2026.11</div>
-    <div class="home-news-text">Our <a href="https://doi.org/10.1016/j.aei.2026.105096">CEBO paper on stair-climbing wheel design</a> was published in <strong class="journal-rank" title="{{ site.data.venues.AEI.ranking.detail | escape }}">[{{ site.data.venues.AEI.ranking.label }}]</strong> <em>Advanced Engineering Informatics</em>.</div>
+    <div class="home-news-text">Our <a href="https://doi.org/10.1016/j.aei.2026.105096">CEBO paper on stair-climbing wheel design</a> was published in <strong class="venue-highlight" title="{{ site.data.venues.AEI.highlight.detail | escape }}">[{{ site.data.venues.AEI.highlight.label | escape }}]</strong> <em>Advanced Engineering Informatics</em>.</div>
   </div>
   <div class="home-news-item">
     <div class="home-news-date">2026.09</div>

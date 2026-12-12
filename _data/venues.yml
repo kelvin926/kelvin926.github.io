@@ -1,17 +1,23 @@
 "AIM":
-  url: https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/aim
+  url: https://www.ieee-asme-mechatronics.info/aim-conferences/
   color: "#7a2e2e"
+  highlight:
+    label: "TMECH Flagship"
+    detail: "Flagship conference of IEEE/ASME Transactions on Mechatronics"
 
 "CASE":
-  url: https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/case
+  url: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/case/
   color: "#2f5f8f"
+  highlight:
+    label: "IEEE RAS Flagship"
+    detail: "One of the three flagship conferences of the IEEE Robotics and Automation Society"
 
 "AEI":
   url: https://www.sciencedirect.com/journal/advanced-engineering-informatics
   color: "#4b5563"
-  ranking:
-    label: "JCR Q1 | Top 2.2%"
-    detail: "2025 Journal Impact Factor: 4th in Engineering, Multidisciplinary"
+  highlight:
+    label: "JCR Q1 | Top 2% | IF 11.5"
+    detail: "2025 JCR: 98th JIF percentile in Engineering, Multidisciplinary (Impact Factor: 11.5)"
 
 "Electronics":
   url: https://www.mdpi.com/journal/electronics

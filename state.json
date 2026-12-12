@@ -17,5 +17,6 @@
     {"key": "kart", "submission_year": 2026},
     {"key": "terrain2026", "submission_year": 2026}
   ],
+  "venue_highlights": {"jcr_2025": ["AEI"], "flagship_conferences": ["AIM", "CASE"]},
   "pending_public_records": ["AIM 2026 shelf-transfer DOI and pages", "CASE 2026 local delivery publication status"]
 }

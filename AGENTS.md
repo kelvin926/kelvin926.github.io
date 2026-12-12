@@ -16,4 +16,5 @@ This repository is public.
 - Preserve the single-page About, Publications, Projects and CV layout, both institutional email contacts, and the HTML CV.
 - Keep current appointments distinct from future degree start dates. Confirm publication status and bibliographic details with the publisher before changing them.
 - Group manuscripts under review by submission year and distinguish them from accepted and published work with an explicit status badge.
+- Keep venue highlights in `_data/venues.yml`. Identify the JIF year and category for journal percentiles and use the organizing body's own description for conference distinctions.
 - Keep `state.json` limited to public project state. Exclude both maintenance files from the generated site.
