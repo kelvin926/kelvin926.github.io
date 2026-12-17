@@ -601,8 +601,9 @@ html[data-theme="dark"] {
 }
 
 .venue-highlight {
-  color: var(--global-text-color-light);
+  color: var(--global-theme-color);
   font-style: normal;
+  font-weight: 600;
   white-space: nowrap;
 }
 
