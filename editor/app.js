@@ -82,12 +82,6 @@ function renderHome() {
   );
 
   homeEditor.append(
-    repeatEditor("연구 분야", home.focus, (item) =>
-      el("div", { class: "grid", "data-kind": "focus" }, [field("제목", item.title), field("내용", item.text, { type: "textarea", short: true })])
-    )
-  );
-
-  homeEditor.append(
     repeatEditor("소식", home.news, (item) =>
       el("div", { class: "grid", "data-kind": "news" }, [
         field("날짜", item.date),
@@ -102,7 +96,6 @@ function collectHome() {
   return {
     ledes: query("lede").map((row) => getFieldValue(row, 0)),
     links: query("link").map((row) => ({ label: getFieldValue(row, 0), href: getFieldValue(row, 1) })),
-    focus: query("focus").map((row) => ({ title: getFieldValue(row, 0), text: getFieldValue(row, 1) })),
     news: query("news").map((row) => ({ date: getFieldValue(row, 0), text: getFieldValue(row, 1) })),
   };
 }

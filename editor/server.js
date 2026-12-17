@@ -91,17 +91,12 @@ function extractAll(content, regex, mapper) {
 }
 
 function parseHome(content) {
-  const intro = getBlock(content, /<div class="home-intro">/, /\n\n<div class="home-focus-row"/);
-  const focus = getBlock(content, /<div class="home-focus-row"/, /\n\n### News/);
+  const intro = getBlock(content, /<div class="home-intro">/, /\n\n### News/);
   const news = getBlock(content, /<div class="home-news">/, /$/);
 
   return {
     ledes: extractAll(intro, /<p class="home-lede">\s*([\s\S]*?)\s*<\/p>/g, (match) => stripTags(match[1].trim())),
     links: extractAll(intro, /<a href="([^"]+)">([\s\S]*?)<\/a>/g, (match) => ({ href: match[1], label: stripTags(match[2]) })),
-    focus: extractAll(focus, /<div class="home-focus-item">\s*<strong>([\s\S]*?)<\/strong>\s*<span>([\s\S]*?)<\/span>\s*<\/div>/g, (match) => ({
-      title: stripTags(match[1]),
-      text: stripTags(match[2]),
-    })),
     news: extractAll(
       news,
       /<div class="home-news-item">\s*<div class="home-news-date">([\s\S]*?)<\/div>\s*<div class="home-news-text">([\s\S]*?)<\/div>\s*<\/div>/g,
@@ -120,16 +115,6 @@ function renderHomeIntro(home) {
     .map((link) => `    <a href="${escapeHtml(link.href)}">${escapeHtml(link.label)}</a>`)
     .join("\n");
   return `<div class="home-intro">\n${ledes}\n  <div class="home-linkbar" aria-label="Profile links">\n${links}\n  </div>\n</div>`;
-}
-
-function renderFocus(home) {
-  const items = (home.focus || [])
-    .filter((item) => item.title || item.text)
-    .map(
-      (item) => `  <div class="home-focus-item">\n    <strong>${escapeHtml(item.title)}</strong>\n    <span>${escapeHtml(item.text)}</span>\n  </div>`
-    )
-    .join("\n");
-  return `<div class="home-focus-row" aria-label="Research focus">\n${items}\n</div>`;
 }
 
 function renderNews(home) {
@@ -154,8 +139,7 @@ function replaceBetween(content, startPattern, endPattern, replacement) {
 
 function saveHomeContent(content, home) {
   let next = content;
-  next = replaceBetween(next, /<div class="home-intro">/, /\n\n<div class="home-focus-row"/, renderHomeIntro(home));
-  next = replaceBetween(next, /<div class="home-focus-row"/, /\n\n### News/, renderFocus(home));
+  next = replaceBetween(next, /<div class="home-intro">/, /\n\n### News/, renderHomeIntro(home));
   next = replaceBetween(next, /<div class="home-news">/, /$/, renderNews(home));
   return next;
 }

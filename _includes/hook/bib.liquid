@@ -3,7 +3,7 @@
 {% endif %}
 {% assign highlight = site.data.venues[entry.abbr].highlight %}
 {% if highlight %}
-  {% capture entrytype %}<strong class="venue-highlight" title="{{ highlight.detail | escape }}">[{{ highlight.label | escape }}]</strong> {{ entrytype }}{% endcapture %}
+  {% capture entrytype %}{{ entrytype }} <span class="venue-highlight" title="{{ highlight.detail | escape }}">({{ highlight.label | replace: " | ", ", " | escape }})</span>{% endcapture %}
 {% endif %}
 {% if entry.volume %}
   {% capture entrytype %}{{ entrytype }}, vol. {{ entry.volume }}{% endcapture %}
