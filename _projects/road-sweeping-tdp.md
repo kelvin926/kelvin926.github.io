@@ -34,4 +34,4 @@ For the autonomous road-sweeping vehicle TDP, I organized ODD, fail-safety/SOTIF
 
 - **Role:** ODD organization, fail-safety/SOTIF review, validation-scenario planning, TDP documentation
 - **Tools:** ODD, SOTIF/fail-safety, validation scenarios, technical documentation
-- **Result:** TDP and validation-scenario documentation; related work presented at IEMEK Fall Conference 2025.
+- **Result:** TDP and validation-scenario documentation; related work presented at ISET 2024 and the IEMEK Fall Conferences 2024 and 2025.
