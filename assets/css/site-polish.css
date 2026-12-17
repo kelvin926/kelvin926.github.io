@@ -420,8 +420,10 @@ html[data-theme="dark"] {
 
 .publications .author em,
 .conference-presentations .author-me {
+  border-bottom: 0;
   font-style: normal;
   font-weight: 600;
+  text-decoration: none;
 }
 
 @media (max-width: 768px) {
@@ -550,7 +552,7 @@ html[data-theme="dark"] {
 
 .about-content .profile.float-right {
   grid-column: 2;
-  grid-row: 1 / 3;
+  grid-row: 1 / span 3;
   float: none !important;
   width: 100%;
   margin: 0;
@@ -558,7 +560,7 @@ html[data-theme="dark"] {
 
 .about-content > h3,
 .about-content > .home-news {
-  grid-column: 1 / -1;
+  grid-column: 1;
 }
 
 .portfolio #bibsearch {
@@ -576,7 +578,7 @@ html[data-theme="dark"] {
   scroll-margin-top: 5.5rem;
 }
 
-.publications .abbr abbr.badge {
+.portfolio .publications ol.bibliography li .abbr abbr.badge {
   padding: 0.3rem 0.4rem;
   border: 1px solid var(--global-divider-color);
   background: transparent !important;
@@ -586,11 +588,11 @@ html[data-theme="dark"] {
   white-space: normal;
 }
 
-.publications .abbr abbr.badge a {
+.portfolio .publications ol.bibliography li .abbr abbr.badge a {
   color: inherit !important;
 }
 
-.publications ol.bibliography li:has(.submission) .abbr abbr.badge {
+.portfolio .publications ol.bibliography li:has(.submission) .abbr abbr.badge {
   border-color: currentColor;
 }
 
