@@ -1,4 +1,4 @@
-### education
+### Education
 
 **Korea Advanced Institute of Science & Technology (KAIST)**<br>
 Cho Chun Shik Graduate School of Mobility<br>
@@ -14,11 +14,11 @@ Expected graduation: Feb. 2027
 B.S., Department of Mobility Science and Engineering<br>
 Feb. 2025, graduated with honors
 
-### research interests
+### Research interests
 
 Vision-language-action (VLA) models, end-to-end autonomous driving, and mobile robotics.
 
-### selected research projects
+### Selected research projects
 
 - [ROMO-S](/projects/romo-s/): comparing generated surround views and bird's-eye views for spatial reasoning with the same camera and LiDAR inputs.
 - [ROMO-B](/projects/romo-b/): ROS 2 software for LiDAR mapping, localization, and waypoint navigation with Nav2 and Autoware.
@@ -30,7 +30,7 @@ Vision-language-action (VLA) models, end-to-end autonomous driving, and mobile r
 - [CEBO](/projects/cebo-stair-climbing-wheel/): Bayesian optimization of stair-climbing wheels using automated CoppeliaSim trials.
 - [Inventory-Inspection Robot Adaptive Suspension](/projects/inventory-inspection-adaptive-suspension/): evaluating stability in simulation with the lift fully extended.
 
-### technical skills
+### Technical skills
 
 **Perception and navigation:** camera-LiDAR fusion, vision-language models, LiDAR mapping, object detection and tracking, DBSCAN, Kalman filtering, Nav2, Autoware
 
@@ -40,7 +40,7 @@ Vision-language-action (VLA) models, end-to-end autonomous driving, and mobile r
 
 **Design and optimization:** Bayesian optimization, CoppeliaSim, CAD, Ansys, hardware feasibility testing
 
-### honors
+### Honors
 
 - **2025** National Research Foundation of Korea Master's Student Research Grant, Individual Research Project
 - **2024** Outstanding Prize, Future Mobility Research Idea Contest, Team Lead
@@ -51,19 +51,19 @@ Vision-language-action (VLA) models, end-to-end autonomous driving, and mobile r
 - **2022** Gold Prize, International Collegiate Autonomous Driving Competition, VLF Racer Division, Team Lead
 - **2019** Bronze Prize, 26th Samsung Humantech Paper Award, High School Division
 
-### teaching and mentoring
+### Teaching and mentoring
 
 - Teaching assistant since Sep. 2023 for 9 major/PBL courses, including Robot Design and Driving PBL, Mobile Robot Operating System, and Autonomous Driving Fundamental Technology PBL.
 - Organized ROS-based small-vehicle, simulator, LiDAR, and vision practice sessions for junior students.
 
-### leadership and international activities
+### Leadership and international activities
 
 - **2022.09 - 2022.12** Led KUMob, an on-campus autonomous-driving society of about 30 members; organized ROS-based small autonomous-vehicle projects, simulator setup, LiDAR/vision practice, and mentoring workflows.
 - **2021.03 - 2025.02** Held department student leadership roles, including vice president, president, and emergency committee leadership.
 - **2024.01 - 2024.02** Selected as an outstanding student representative for a UNLV overseas training program; participated in a UNLV autonomous-vehicle project, robotics/vision sessions, an Intel Graphics automotive Q&A, and CES 2024.
 - **2024.12 - 2025.01** Selected again for a UNLV overseas training program; completed AI + IoT, communication, and Linux-based automotive electronic-system practice, and attended CES 2025.
 
-### additional research and feasibility work
+### Additional research and feasibility work
 
 - [Autonomous Road-Sweeping Vehicle TDP](/projects/road-sweeping-tdp/): ODD, fail-safety/SOTIF, validation-scenario, and TDP documentation.
 - [Aircraft Towing and GPAU Feasibility](/projects/aircraft-towing-gpau/): autonomous/remote towing architecture, LiDAR collision-prevention concept, and Isaac Sim feasibility review.
