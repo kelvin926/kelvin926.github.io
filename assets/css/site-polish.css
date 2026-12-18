@@ -418,7 +418,7 @@ html[data-theme="dark"] {
   font-size: 0.98rem !important;
 }
 
-.publications .author em,
+.portfolio .publications ol.bibliography li .author em,
 .conference-presentations .author-me {
   border-bottom: 0;
   font-style: normal;
@@ -707,4 +707,10 @@ html[data-theme="dark"] {
 .conference-title strong,
 .publications .title {
   font-weight: 500;
+}
+
+.portfolio .publications ol.bibliography li .abbr abbr.badge {
+  display: inline-block;
+  width: auto !important;
+  min-width: 4.5rem;
 }
